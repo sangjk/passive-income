@@ -30,6 +30,16 @@ Example:
   Rate = ($60,000 + $10,000) ÷ 1,200 = $58/hour
 ```
 
+### Should you keep or sell a spare gaming PC?
+
+1. Get a current sale offer. Subtract fees and shipping to find what you'd keep today.
+2. Pick a trial and an end date. For a spare PC you can dedicate, record paid hours and the payout after platform and withdrawal fees. Measure power at the wall during both play and waiting. Count the full cost of running it if the alternative is selling it now. If the alternative is keeping it without renting, compare the cost of the two ways you would use it.
+3. For the full comparison period, add the estimated resale proceeds to the expected payout and subtract electricity and any setup costs. Test a low-booking scenario before treating one week's numbers as a monthly average.
+
+Example, with invented figures over six months: sell today for $380 after fees, or sell later for $350 after fees and earn $36 in rental payouts along the way. With $12 in electricity and $8 in setup costs, keeping the PC comes to $366. You'd need $50 in payouts to match the offer today. At 100 paid hours, that means keeping $0.50 per paid hour after fees. If payouts have a minimum withdrawal amount, check that you can actually cash out by the comparison date.
+
+For a longer example that also compares mining and compute jobs, see [How to make money with a gaming PC you already own](https://www.ministryofgaming.com/blog/make-money-with-gaming-pc).
+
 ---
 
 ## 📊 Platform Fee Comparison
